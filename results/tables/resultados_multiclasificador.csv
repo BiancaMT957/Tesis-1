@@ -1,0 +1,46 @@
+Mecanismo,Método,Clasificador,Accuracy,F1-score,Tiempo(s)
+MCAR,Media,Reg. Logística,0.5122,0.4576,0.02
+MCAR,Media,Random Forest,0.6646,0.3956,0.98
+MCAR,Media,SVM,0.6113,0.4848,0.72
+MCAR,Mediana,Reg. Logística,0.5137,0.4621,0.01
+MCAR,Mediana,Random Forest,0.6601,0.3754,0.99
+MCAR,Mediana,SVM,0.6113,0.4848,0.7
+MCAR,KNN,Reg. Logística,0.5091,0.4633,0.01
+MCAR,KNN,Random Forest,0.6601,0.3857,0.95
+MCAR,KNN,SVM,0.6159,0.4857,0.72
+MCAR,MICE,Reg. Logística,0.5122,0.4595,0.01
+MCAR,MICE,Random Forest,0.6585,0.3978,0.98
+MCAR,MICE,SVM,0.6159,0.496,0.65
+MCAR,MissForest,Reg. Logística,0.5198,0.467,0.01
+MCAR,MissForest,Random Forest,0.6646,0.3923,1.38
+MCAR,MissForest,SVM,0.6143,0.497,0.69
+MAR,Media,Reg. Logística,0.5305,0.4653,0.01
+MAR,Media,Random Forest,0.6448,0.372,0.92
+MAR,Media,SVM,0.6265,0.5279,0.71
+MAR,Mediana,Reg. Logística,0.5259,0.4591,0.01
+MAR,Mediana,Random Forest,0.6616,0.3967,0.96
+MAR,Mediana,SVM,0.628,0.5271,0.65
+MAR,KNN,Reg. Logística,0.5244,0.4545,0.01
+MAR,KNN,Random Forest,0.6524,0.377,0.96
+MAR,KNN,SVM,0.6204,0.5165,0.65
+MAR,MICE,Reg. Logística,0.5259,0.461,0.01
+MAR,MICE,Random Forest,0.6555,0.3957,1.0
+MAR,MICE,SVM,0.6235,0.5259,0.69
+MAR,MissForest,Reg. Logística,0.5213,0.4549,0.01
+MAR,MissForest,Random Forest,0.654,0.3815,0.97
+MAR,MissForest,SVM,0.622,0.5156,0.68
+MNAR,Media,Reg. Logística,0.5198,0.4541,0.01
+MNAR,Media,Random Forest,0.6631,0.4075,0.96
+MNAR,Media,SVM,0.5915,0.4981,0.74
+MNAR,Mediana,Reg. Logística,0.5259,0.4572,0.01
+MNAR,Mediana,Random Forest,0.6448,0.3787,0.99
+MNAR,Mediana,SVM,0.593,0.4991,0.68
+MNAR,KNN,Reg. Logística,0.5213,0.4549,0.01
+MNAR,KNN,Random Forest,0.6448,0.3885,0.98
+MNAR,KNN,SVM,0.5671,0.4818,0.68
+MNAR,MICE,Reg. Logística,0.5183,0.4495,0.01
+MNAR,MICE,Random Forest,0.6555,0.3825,0.98
+MNAR,MICE,SVM,0.5945,0.5092,0.67
+MNAR,MissForest,Reg. Logística,0.5168,0.4468,0.01
+MNAR,MissForest,Random Forest,0.6509,0.3657,0.97
+MNAR,MissForest,SVM,0.5884,0.4828,0.69
